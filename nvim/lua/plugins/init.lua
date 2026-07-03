@@ -1,0 +1,7 @@
+require("plugins.treesitter")
+require("plugins.autocomplete")
+require("plugins.bufferline")
+require("plugins.colours")
+require("plugins.oil")
+require("plugins.misc")
+require("plugins.ai")
